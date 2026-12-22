@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ca-valencia">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Orienta’t · Transició a l’ESO</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#ffffff;
+color:#333;
+}
+
+/* CONTENEDOR GENERAL */
+
+.wrapper{
+width:75%;
+margin:auto;
+}
+
+/* BOTON VOLVER */
+
+.back{
+margin-top:20px;
+}
+
+.back a{
+background:#6d2548;
+color:white;
+padding:8px 18px;
+border-radius:20px;
+text-decoration:none;
+font-weight:bold;
+font-size:14px;
+}
+
+.back a:hover{
+background:#a65277;
+}
+
+/* CABECERA */
+
+header{
+background:#a65277;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:15px;
+border-radius:10px;
+}
+
+header h1{
+margin:0;
+font-size:30px;
+}
+
+/* SECCIONES */
+
+.section{
+margin-top:40px;
+}
+
+.section h2{
+color:#6d2548;
+border-left:6px solid #a65277;
+padding-left:10px;
+margin-bottom:15px;
+}
+  
+ul{
+line-height:1.8;
+}
+  
+/* MATERIES */
+
+.subjects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:15px;
+}
+
+.subject{
+background:#f3f3f3;
+padding:15px 18px;
+border-radius:10px;
+border-left:5px solid #a65277;
+box-shadow:0 1px 4px rgba(0,0,0,0.08);
+font-size:15px;
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+/* BLOQUE CONSEJOS */
+
+.tips{
+background:#fff2f7;
+padding:25px;
+border-radius:12px;
+border-left:6px solid #a65277;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+}
+
+/* TEXTO CONSEJOS */
+
+.tips-text{
+flex:1;
+line-height:1.7;
+font-size:16px;
+}
+
+/* IMAGEN CONSEJOS */
+
+.tips img{
+width:640px;
+max-width:55%;
+height:auto;
+}
+
+/* IMAGEN TRANSICIÓN */
+
+.transicio{
+text-align:center;
+margin-top:20px;
+}
+
+.transicio img{
+max-width:100%;
+height:auto;
+border-radius:10px;
+}
+
+/* TEXTO FINAL CENTRADO */
+
+.benvinguda{
+width:75%;
+margin:30px auto;
+text-align:center;
+font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+background:#a65277;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+border-radius:10px;
+width:75%;
+margin-left:auto;
+margin-right:auto;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:900px){
+
+.wrapper{
+width:90%;
+}
+
+.benvinguda{
+width:90%;
+}
+
+footer{
+width:90%;
+}
+
+.tips{
+flex-direction:column;
+text-align:left;
+}
+
+.tips img{
+max-width:220px;
+margin-top:10px;
+}
+
+}
+
+
+.logo-centre {margin:25px auto 10px;display:block;width:100%;height:auto;max-width:1013px}
+.project-label {text-align:center; font-size:1rem;color:#6d2548;font-weight:700;letter-spacing:.08em}
+header {background:#6d2548}
+.section {max-width:100%;overflow-wrap:break-word}
+body{line-height:1.6}
+.draft {background:#fff2f7;border-left:5px solid #6d2548;padding:12px 16px;margin:20px 0}
+.route {display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:20px;background:#fff2f7;border-radius:12px}
+.route span {font-weight:bold;background:#fff;border:2px solid #6d2548; padding:10px 15px;border-radius:10px;color:#6d2548}
+.tips{display:block}
+a{color:#6d2548}
+a:focus-visible {outline:3px solid #6d2548;outline-offset:4px}
+footer {background:#6d2548}
+@media print{.draft{display:none}.wrapper,footer{width:95%}}
+</style>
+</head>
+
+
+<body>
+
+<div class="wrapper">
+
+<img class="logo-centre" src="logo-eoe.png" alt="Generalitat Valenciana · CEIP Eugenio Martí Sanchis · Orientació Educativa">
+<p class="project-label">ORIENTA'T · ORIENTACIÓ EDUCATIVA</p>
+
+<header>
+<h1>🎒 Transició de 6é EP a 1r ESO</h1>
+<p>CEIP Eugenio Martí Sanchis · Orientació Educativa</p>
+</header>
+<p class="draft"><strong>Esborrany de treball.</strong> Material de partida per revisar amb el professorat abans de compartir-lo amb l'alumnat.</p>
+<main id="contingut">
+
+
+<section class="section">
+
+<h2>📚 Què és l'ESO?</h2>
+
+<p>S'anomena <strong>Educació Secundària Obligatòria (ESO)</strong>.</p>
+
+<p>És <strong>SECUNDÀRIA</strong> perquè ve després de l'Educació Primària.</p>
+
+<p>És <strong>OBLIGATÒRIA</strong> perquè l'han de cursar tots els joves entre <strong>12 i 16 anys</strong>.</p>
+
+<p>Té una durada de <strong>4 cursos</strong>.</p>
+
+</section>
+
+
+<section class="section">
+
+<h2>🏫 Sistema educatiu</h2>
+
+<p>Aquest és un esquema simplificat del sistema educatiu.</p>
+
+<div class="route"><span>Educació Primària · 6 cursos</span> <b aria-hidden="true">→</b> <span>ESO · 4 cursos</span></div>
+
+</section>
+
+
+
+<section class="section">
+
+<h2>📖 Com és l'ESO?</h2>
+
+<p>En secundària les assignatures ja no s'anomenen <strong>àrees</strong>, ara s'anomenen <strong>matèries</strong>.</p>
+
+<p>Tindràs un total de <strong>12 matèries diferents</strong>.</p>
+
+<p>Algunes ja les coneixes: <strong>Valencià, Castellà, Anglés, Matemàtiques, Educació Física, Música o Plàstica</strong>.</p>
+
+<p>Altres canvien un poc. Per exemple, Coneixement del Medi, que a l'ESO es divideix en dos:</p>
+
+<ul>
+<li>🌍 Geografia i Història</li>
+<li>🔬 Biologia i Geologia</li>
+</ul>
+
+<p>També apareixeran matèries noves com <strong>Tecnologia i Digitalització</strong> o una <strong>matèria optativa com per exemple Projecte Interdisciplinar</strong>.</p>
+
+<p>Cada matèria tindrà un professor o professora diferent i tindràs una <strong>tutoria setmanal</strong>.</p>
+
+<p><strong>Consulta al web del teu futur institut</strong> les matèries de 1r d’ESO i la distribució de les hores lectives setmanals.</p>
+
+
+</section>
+
+
+<section class="section">
+
+<h2>✅ Consells per a tindre èxit en l'ESO</h2>
+
+<div class="tips">
+
+<div class="tips-text">
+
+📅 <strong>Utilitza l'agenda.</strong><br>
+T'ajudarà a organitzar deures, treballs i exàmens.<br><br>
+
+📚 <strong>Crea un hàbit d'estudi.</strong><br>
+Estudia un poc cada vesprada.<br><br>
+
+✏️ <strong>Repassa el que aprens.</strong><br>
+Fes esquemes i revisa els apunts.<br><br>
+
+👂 <strong>Para atenció en classe.</strong><br>
+Com més atengues, menys hauràs d'estudiar a casa.<br><br>
+
+😴 <strong>Dorm bé.</strong><br>
+Dormir suficient t'ajudarà a concentrar-te.<br><br>
+
+🍎 <strong>Porta esmorzar.</strong><br>
+Per a tindre energia durant el matí.<br><br>
+
+🎒 <strong>Prepara la motxilla cada vesprada.</strong><br>
+Revisa l'horari del dia següent.
+
+</div>
+
+
+
+</div>
+
+</section>
+
+</div>
+
+<div class="benvinguda">
+El teu pas a l’ESO comença ací!
+</div>
+
+<footer>
+CEIP Eugenio Martí Sanchis · Orientació Educativa<br><small>Recurs de partida: <a style="color:white" href="https://orientat.github.io/didinpuig/transicio.html">Orienta't · Transició de 6é EP a 1r ESO</a> (IES Didín Puig). Revisió i adaptació pendents de validació.</small>
+</footer>
+
+</body>
+</html>
